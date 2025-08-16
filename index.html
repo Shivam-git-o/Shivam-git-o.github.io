@@ -3,114 +3,145 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Portfolio</title>
+  <title>JEEthos - JEE & Olympiad Resources</title>
   <style>
     body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       margin: 0;
-      background: #f9f9f9;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f9f9fb;
       color: #333;
     }
+
+    /* Header */
     header {
-      background: #4CAF50;
+      background: linear-gradient(135deg, #4f46e5, #9333ea);
       color: white;
-      text-align: center;
       padding: 2rem 1rem;
+      text-align: center;
     }
+
     header h1 {
       margin: 0;
       font-size: 2.5rem;
+      font-weight: bold;
     }
+
+    header p {
+      margin: 0.5rem 0 0;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    /* Tagline */
+    .tagline {
+      text-align: left;
+      font-size: 0.95rem;
+      padding: 0.5rem 1rem;
+      color: #444;
+      font-style: italic;
+    }
+
+    /* Navigation */
     nav {
       margin-top: 1rem;
     }
+
     nav a {
-      color: white;
       margin: 0 1rem;
       text-decoration: none;
-      font-weight: bold;
+      color: white;
+      font-weight: 600;
+      transition: 0.2s;
     }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Section */
     section {
-      padding: 3rem 2rem;
-      max-width: 900px;
-      margin: auto;
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1rem;
     }
+
     h2 {
-      color: #4CAF50;
-      border-bottom: 2px solid #4CAF50;
-      display: inline-block;
-      margin-bottom: 1rem;
+      border-left: 5px solid #4f46e5;
+      padding-left: 10px;
+      color: #4f46e5;
     }
+
     .projects {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 1.5rem;
+      gap: 1rem;
+      margin-top: 1rem;
     }
-    .project-card {
+
+    .card {
       background: white;
-      border-radius: 8px;
-      padding: 1rem;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-      transition: transform 0.2s ease;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
     }
-    .project-card:hover {
-      transform: scale(1.03);
+
+    .card:hover {
+      transform: translateY(-5px);
     }
+
+    /* Footer */
     footer {
-      text-align: center;
-      background: #333;
-      color: white;
-      padding: 1.5rem 1rem;
       margin-top: 2rem;
+      background: #f3f4f6;
+      padding: 1rem;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    footer strong {
+      color: #111;
     }
   </style>
 </head>
 <body>
 
   <header>
-    <h1>Shivam Pandey</h1>
-    <p>Student | Aspiring Researcher | AI & Math Enthusiast</p>
+    <h1>JEEthos</h1>
+    <p>JEE & Olympiad Resources</p>
     <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+      <a href="#">Home</a>
+      <a href="#">Projects</a>
+      <a href="#">Contact</a>
     </nav>
   </header>
 
-  <section id="about">
-    <h2>About Me</h2>
-    <p>
-      Hi! I’m Shivam. I love exploring mathematics, computer science, and artificial intelligence.  
-      This site is a collection of my projects, ideas, and learning resources.
-    </p>
-  </section>
+  <div class="tagline">
+    📘 This page has all materials and resources for JEE & Olympiads.
+  </div>
 
-  <section id="projects">
-    <h2>Projects</h2>
+  <section>
+    <h2>Projects & Resources</h2>
     <div class="projects">
-      <div class="project-card">
+      <div class="card">
         <h3>Math Resources</h3>
-        <p>A curated collection of problem sets, Olympiad materials, and reference notes.</p>
+        <p>Hand-picked problems, notes, and solutions for JEE & Olympiad mathematics.</p>
       </div>
-      <div class="project-card">
+      <div class="card">
         <h3>AI Learning Path</h3>
-        <p>Step-by-step roadmap of free resources to learn machine learning and AI.</p>
+        <p>A structured journey into Artificial Intelligence and Machine Learning.</p>
       </div>
-      <div class="project-card">
+      <div class="card">
         <h3>Personal Notes</h3>
-        <p>My notes on algorithms, proofs, and cool topics I’ve been exploring.</p>
+        <p>My personal notes and key insights for competitive exams.</p>
       </div>
     </div>
   </section>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
-    <p>GitHub: <a href="https://github.com/Shivam-git-o" target="_blank">github.com/Shivam-git-o</a></p>
-  </section>
-
   <footer>
-    <p>© 2025 Shivam Pandey | Built with ❤️ on GitHub Pages</p>
+    <p><strong>Founder:</strong> Shivam Pandey</p>
+    <p>Student | Aspiring Researcher | AI & Math Enthusiast</p>
   </footer>
 
 </body>
